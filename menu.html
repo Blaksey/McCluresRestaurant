@@ -15,22 +15,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu - McClure's Restaurant</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="menu.css">
 </head>
 <body>
-    <div id="navbar-placeholder"></div>
+    <div id="navbar-placeholder" class="diner-navbar"></div>
 
-    <nav class="menu-subnav" hidden>
-        <div class="subnav-container" data-menu-subnav></div>
-    </nav>
-
-    <main>
-        <section class="content-section">
-            <div class="container" data-menu-content></div>
-        </section>
+    <main class="diner">
+        <div class="diner-hero">
+            <div class="diner-wrap diner-intro">
+                <div>
+                    <h1>Our Menu</h1>
+                    <div class="diner-pdfs" data-menu-pdfs></div>
+                </div>
+                <div class="diner-photos">
+                    <img src="images/BaconCheeseburger.jpeg" alt="McClure's bacon cheeseburger" width="195" height="194">
+                    <img src="images/HotdogSauceSlaw.jpeg" alt="Hot dog with sauce and slaw" width="195" height="194">
+                    <img src="images/HotFudgeCake.jpeg" alt="Hot fudge cake" width="195" height="194">
+                </div>
+            </div>
+        </div>
+        <div class="diner-wrap diner-layout">
+            <nav class="diner-index" id="menu-categories" aria-labelledby="menu-categories-title" hidden>
+                <h2 id="menu-categories-title">Categories</h2>
+                <ul data-menu-index></ul>
+            </nav>
+            <div data-menu-content>
+                <noscript><p>Enable JavaScript to view the menu.</p></noscript>
+            </div>
+        </div>
     </main>
 
     <div id="footer-placeholder"></div>
 
     <script src="script.js"></script>
+    <script type="module" src="menu.js"></script>
 </body>
 </html>

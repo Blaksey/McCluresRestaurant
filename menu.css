@@ -1,0 +1,266 @@
+.diner-navbar {
+    min-height: 82px;
+}
+
+.diner-wrap {
+    width: min(1160px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.diner-hero {
+    background: var(--paper-deep);
+    border-bottom: 1px solid var(--line);
+}
+
+.diner-intro {
+    min-height: 264px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding-block: 16px;
+}
+
+.diner h1 {
+    color: var(--primary);
+    font: bold clamp(3.2rem, 7vw, 6.4rem)/.98 var(--heading-font);
+    letter-spacing: -.065em;
+}
+
+.diner-pdfs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    margin-top: 16px;
+    font-size: .88rem;
+    font-weight: 650;
+}
+
+.diner a {
+    color: var(--primary);
+    text-underline-offset: .2em;
+}
+
+.diner-photos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.diner-photos img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.diner-layout {
+    display: grid;
+    grid-template-columns: 216px minmax(0, 1fr);
+    align-items: start;
+    gap: 44px;
+    padding-block: 30px 26px;
+}
+
+.diner-index {
+    position: sticky;
+    top: 98px;
+    max-height: calc(100vh - 110px);
+    overflow: auto;
+}
+
+.diner-index[hidden] + [data-menu-content] {
+    grid-column: 1 / -1;
+}
+
+.diner-index h2 {
+    margin-bottom: 8px;
+    font: 700 .95rem/1.5 "Segoe UI", sans-serif;
+}
+
+.diner-index ul, .diner-dishes, .diner-flavors {
+    list-style: none;
+}
+
+.diner-index ul {
+    display: grid;
+    border-top: 1px solid var(--line);
+}
+
+.diner-index a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    min-height: 44px;
+    padding: 7px 5px;
+    border-bottom: 1px solid var(--line);
+    font-size: .94rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.diner-index a::after {
+    content: "";
+    width: 5px;
+    height: 5px;
+    flex: 0 0 5px;
+    border-top: 1px solid;
+    border-right: 1px solid;
+    transform: rotate(45deg);
+}
+
+.diner-index a:hover {
+    background: var(--paper-deep);
+}
+
+.diner-category {
+    margin-bottom: 28px;
+}
+
+.diner-category h2 {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary);
+    color: var(--primary);
+    font: bold clamp(1.8rem, 4vw, 2.85rem)/1.08 var(--heading-font);
+    letter-spacing: -.035em;
+}
+
+.diner-category h3 {
+    margin-block: 20px 5px;
+    color: var(--primary);
+    font: 700 1.2rem/1.5 "Segoe UI", sans-serif;
+}
+
+.diner-category h4 {
+    margin-block: 14px 6px;
+}
+
+.diner-dish {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 3px 12px;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+.diner-dish-name, .diner-description {
+    overflow-wrap: anywhere;
+}
+
+.diner-price {
+    grid-column: 2;
+    grid-row: 1;
+    color: var(--primary);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.diner-description, .diner-note {
+    color: var(--text-light);
+}
+
+.diner-description {
+    grid-column: 1 / -1;
+    max-width: 64ch;
+    font-size: .95rem;
+}
+
+.diner-note {
+    max-width: 70ch;
+    margin-block: 10px;
+}
+
+.diner-badge {
+    width: fit-content;
+    padding: 3px 8px;
+    border-radius: 5px;
+    color: var(--primary);
+    background: #e5eafa;
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+.diner-flavors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.diner-flavors li {
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+
+.diner-back {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .diner-navbar {
+        min-height: 72px;
+    }
+
+    .diner-wrap {
+        width: calc(100% - 30px);
+    }
+
+    .diner-intro {
+        min-height: 0;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .diner h1 {
+        font-size: clamp(2rem, 8vw, 3.55rem);
+    }
+
+    .diner-pdfs {
+        gap: 4px 12px;
+        margin-top: 9px;
+        font-size: .76rem;
+    }
+
+    .diner-photos {
+        display: block;
+    }
+
+    .diner-photos img {
+        display: block;
+        max-height: 132px;
+        border-radius: 7px;
+    }
+
+    .diner-photos img:not(:first-child) {
+        display: none;
+    }
+
+    .diner-layout {
+        display: block;
+        padding-block: 13px 24px;
+    }
+
+    .diner-index {
+        position: static;
+        max-height: none;
+        margin-bottom: 18px;
+    }
+
+    .diner-index ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 8px;
+    }
+
+    .diner-index a {
+        font-size: .87rem;
+    }
+
+    .diner-back {
+        display: inline-block;
+        margin-top: 12px;
+        font-weight: 650;
+    }
+
+}

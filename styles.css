@@ -5,10 +5,13 @@
     --primary-light: #4477CC;
 
     /* Neutral Colors */
-    --text-dark: #333;
-    --text-light: #666;
+    --text-dark: #172345;
+    --text-light: #4e5a70;
     --white: #fff;
-    --gray-light: #e8e8e8;
+    --paper: #faf7f0;
+    --paper-deep: #ede7d8;
+    --line: #dedbd4;
+    --heading-font: Georgia, serif;
     --gray-medium: #e0e0e0;
 
     /* Shadows */
@@ -32,13 +35,20 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 150px; /* Accounts for sticky navbar + subnav height */
+    scroll-padding-top: 6rem;
 }
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: var(--text-dark);
+    background-color: var(--paper);
+}
+
+main h1,
+main h2 {
+    font-family: var(--heading-font);
+    line-height: 1.2;
 }
 
 .container {
@@ -124,47 +134,9 @@ body {
     transition: all 0.3s;
 }
 
-/* Menu Sub-Navigation */
-.menu-subnav {
-    background-color: var(--white);
-    border-bottom: 2px solid var(--primary);
-    box-shadow: var(--shadow-sm);
-}
-
-.subnav-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0;
-    justify-content: center;
-}
-
-.subnav-link {
-    padding: 15px 20px;
-    color: var(--primary);
-    text-decoration: none;
-    font-weight: 500;
-    font-size: 0.95rem;
-    border-bottom: 3px solid transparent;
-    transition: all var(--transition-fast);
-    white-space: nowrap;
-}
-
-.subnav-link:hover {
-    background-color: var(--gray-light);
-    border-bottom-color: var(--primary);
-}
-
-.subnav-link.active {
-    border-bottom-color: var(--primary);
-    font-weight: 600;
-}
-
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    background: linear-gradient(135deg, var(--text-dark), var(--primary));
     color: var(--white);
     padding: 100px 20px;
     text-align: center;
@@ -213,7 +185,7 @@ body {
 /* Features Section */
 .features {
     padding: 60px 20px;
-    background-color: var(--gray-light);
+    background-color: var(--paper-deep);
 }
 
 .feature-grid {
@@ -246,7 +218,7 @@ body {
 .cta {
     padding: 60px 20px;
     text-align: center;
-    background-color: var(--white);
+    background-color: var(--paper);
 }
 
 .cta h2 {
@@ -282,7 +254,7 @@ body {
 /* About Section */
 .about-section {
     padding: 60px 20px;
-    background-color: var(--white);
+    background-color: var(--paper);
 }
 
 .about-section h2 {
@@ -299,243 +271,6 @@ body {
     max-width: 900px;
     margin: 0 auto;
     text-align: center;
-}
-
-/* Menu Items */
-.menu-category {
-    margin-bottom: 40px;
-}
-
-.menu-pdf-links {
-    text-align: center;
-    margin: 20px 0;
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.menu-info {
-    background: var(--gray-light);
-    padding: 20px;
-    border-radius: var(--border-radius);
-    margin-bottom: 30px;
-}
-
-.menu-info h3 {
-    color: var(--primary);
-    margin-bottom: 0.5rem;
-    margin-top: 1rem;
-}
-
-.menu-info h3:first-child {
-    margin-top: 0;
-}
-
-.menu-info p {
-    color: var(--text-light);
-    margin-bottom: 0.5rem;
-}
-
-.category-note {
-    font-style: italic;
-    color: var(--text-light);
-    margin-bottom: 1rem;
-}
-
-.menu-block-label {
-    margin-top: 15px;
-    font-weight: 600;
-    color: var(--text-dark);
-}
-
-.menu-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.menu-list-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 10px 15px;
-    background: var(--white);
-    border-radius: 5px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-    gap: 15px;
-    max-width: 500px;
-}
-
-.menu-list-item .item-name {
-    flex: 1;
-    color: var(--text-dark);
-    font-size: 0.95rem;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.menu-list-item .item-name .item-description {
-    font-size: 0.85rem;
-    color: var(--text-light);
-    font-style: italic;
-}
-
-.menu-list-item .item-price {
-    font-weight: bold;
-    color: var(--primary);
-    font-size: 1rem;
-    white-space: nowrap;
-}
-
-/* Featured Menu Items (with longer descriptions) */
-.featured-menu-item {
-    background: var(--white);
-    padding: 15px 20px;
-    border-radius: var(--border-radius);
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-    margin-bottom: 15px;
-}
-
-.featured-menu-item .item-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 8px;
-    gap: 15px;
-}
-
-.featured-menu-item .item-title {
-    font-weight: 600;
-    color: var(--text-dark);
-    font-size: 1.05rem;
-}
-
-.featured-menu-item .item-price {
-    font-weight: bold;
-    color: var(--primary);
-    font-size: 1rem;
-    white-space: nowrap;
-}
-
-.featured-menu-item .item-description {
-    font-size: 0.9rem;
-    color: var(--text-light);
-    line-height: 1.5;
-}
-
-/* Dessert Subsection Headings */
-.dessert-subsection-heading {
-    margin-top: 30px;
-    color: var(--primary);
-}
-
-/* Flavor Grid for multiple flavor listings */
-.flavor-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 15px;
-    padding: 15px;
-    background: var(--gray-light);
-    border-radius: var(--border-radius);
-}
-
-.flavor-item {
-    font-size: 0.9rem;
-    color: var(--text-dark);
-    background: var(--white);
-    border-radius: 20px;
-    padding: 8px 16px;
-    cursor: default;
-    transition: all var(--transition-fast);
-    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
-    border: 1px solid transparent;
-}
-
-.flavor-item:hover {
-    background: var(--primary);
-    color: var(--white);
-    transform: translateY(-1px);
-    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-}
-
-/* Size pricing list */
-.size-pricing {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin-top: 15px;
-    padding: 15px;
-    background: var(--gray-light);
-    border-radius: var(--border-radius);
-}
-
-.size-pricing .size-item {
-    display: flex;
-    gap: 10px;
-    align-items: baseline;
-}
-
-.size-pricing .size-name {
-    color: var(--text-dark);
-    font-weight: 500;
-}
-
-.size-pricing .size-price {
-    color: var(--primary);
-    font-weight: bold;
-}
-
-/* Location indicator */
-.location-badge {
-    display: inline-block;
-    background: var(--primary);
-    color: var(--white);
-    padding: 4px 12px;
-    border-radius: 15px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-bottom: 10px;
-}
-
-.menu-error {
-    background: var(--gray-light);
-    border-radius: var(--border-radius);
-    color: var(--text-dark);
-    padding: 20px;
-}
-
-.menu-items {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
-    margin-top: 20px;
-}
-
-.menu-item {
-    background: var(--white);
-    padding: 20px;
-    border-radius: var(--border-radius);
-    box-shadow: var(--shadow-sm);
-}
-
-.menu-item h3 {
-    color: var(--primary);
-    margin-bottom: 0.5rem;
-}
-
-.menu-item .price {
-    font-weight: bold;
-    color: var(--text-dark);
-    font-size: 1.2rem;
-}
-
-.menu-item p {
-    color: var(--text-light);
-    margin-top: 0.5rem;
 }
 
 /* Locations */
@@ -648,7 +383,7 @@ body {
 .form-group select {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--line);
     border-radius: 5px;
     font-size: 1rem;
     font-family: inherit;
@@ -707,7 +442,7 @@ body {
 
 /* Footer */
 footer {
-    background-color: var(--text-dark);
+    background-color: var(--primary);
     color: var(--white);
     text-align: center;
     padding: 20px;
@@ -860,16 +595,6 @@ footer p {
     .timeline-item::before {
         left: -20px;
     }
-
-    .subnav-container {
-        gap: 0;
-        padding: 0 5px;
-    }
-
-    .subnav-link {
-        padding: 10px 12px;
-        font-size: 0.85rem;
-    }
 }
 
 @media (max-width: 480px) {
@@ -887,10 +612,5 @@ footer p {
 
     .nav-container {
         padding: 0 15px;
-    }
-
-    .subnav-link {
-        padding: 8px 6px;
-        font-size: 0.75rem;
     }
 }

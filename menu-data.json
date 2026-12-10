@@ -10,21 +10,6 @@
       "href": "files/PomeroyPrintableMenu.pdf"
     }
   ],
-  "menuInfo": [
-    {
-      "title": "Sandwich Baskets",
-      "details": [
-        "Add $5.75 to the sandwich cost and we serve it with french fries, baked beans and slaw!"
-      ]
-    },
-    {
-      "title": "Choice of Toppings",
-      "details": [
-        "Deluxe has pickles, onions, lettuce, miracle whip & tomato (.15 extra)",
-        "$0.50 To add extra cheese to any sandwich."
-      ]
-    }
-  ],
   "categories": [
     {
       "id": "hamburgers",
@@ -91,22 +76,22 @@
               "price": "$8.99"
             },
             {
-              "title": "Chiliburger",
+              "name": "Chiliburger",
               "description": "Hamburger with Hot Dog Sauce",
               "price": "$4.20"
             },
             {
-              "title": "Double Chiliburger",
+              "name": "Double Chiliburger",
               "description": "Double Hamburger with Hot Dog Sauce",
               "price": "$6.50"
             },
             {
-              "title": "Sonnyburger",
+              "name": "Sonnyburger",
               "description": "2 Hamburgers with Onion, Pickle, Slaw, Tomato, Special Cheese Sauce",
               "price": "$6.49"
             },
             {
-              "title": "Billyburger",
+              "name": "Billyburger",
               "description": "Bacon Cheeseburger with a Fried Chicken Patty & Special Cheese Sauce",
               "price": "$6.99"
             }
@@ -160,6 +145,20 @@
       "title": "Sandwiches",
       "content": [
         {
+          "type": "note",
+          "label": "Sandwich Baskets",
+          "text": "Add $5.75 to the sandwich cost and we serve it with french fries, baked beans and slaw!"
+        },
+        {
+          "type": "note",
+          "label": "Choice of Toppings",
+          "text": "Deluxe has pickles, onions, lettuce, miracle whip & tomato (.15 extra)"
+        },
+        {
+          "type": "note",
+          "text": "$0.50 To add extra cheese to any sandwich."
+        },
+        {
           "type": "list",
           "items": [
             {
@@ -179,7 +178,7 @@
               "price": "$4.00"
             },
             {
-              "title": "Bologna",
+              "name": "Bologna",
               "description": "Thick sliced and fried like at home",
               "price": "$3.75"
             },
@@ -204,7 +203,7 @@
               "price": "$6.49"
             },
             {
-              "title": "BLT",
+              "name": "BLT",
               "description": "Try with cheese and miracle whip",
               "price": "$5.50"
             },
@@ -217,7 +216,7 @@
               "price": "$2.25"
             },
             {
-              "title": "Hot Italian Sub",
+              "name": "Hot Italian Sub",
               "description": "Ham, Salami, Provolone Cheese, Lettuce, Tomato, Italian dressing",
               "price": "$7.50"
             }
@@ -352,7 +351,7 @@
               "price": "$7.99"
             },
             {
-              "title": "Taco in a Bag (Sour Cream Extra)",
+              "name": "Taco in a Bag (Sour Cream Extra)",
               "description": "Taco meat, chips, cheese, lettuce, tomato, & taco sauce",
               "price": "$6.50"
             },
@@ -493,37 +492,37 @@
         },
         {
           "type": "featured-item",
-          "title": "Banana Split",
+          "name": "Banana Split",
           "price": "$6.50",
           "description": "What's a banana split without nuts, whipped cream, and a cherry topping it off! We add them (no extra charge) to our delicious blend of chocolate and vanilla soft serve with strawberry, pineapple, chocolate syrup, and a whole banana. We don't monkey around with this popular recipe!"
         },
         {
           "type": "featured-item",
-          "title": "Turtle Sundae",
+          "name": "Turtle Sundae",
           "price": "$5.99",
           "description": "Our version of a classic. Vanilla soft served layered with delicious hot fudge and caramel toppings, with walnuts, whipped cream and a red cherry!"
         },
         {
           "type": "featured-item",
-          "title": "Hot Fudge Cake",
+          "name": "Hot Fudge Cake",
           "price": "$5.99",
           "description": "A chocolate delight with a chewy brownie cake as foundation for vanilla soft serve, another chewy brownie cake, thick hot fudge, smooth whipped cream, and a red cherry on top!"
         },
         {
           "type": "featured-item",
-          "title": "Strawberry Shortcake",
+          "name": "Strawberry Shortcake",
           "price": "$5.99",
           "description": "Strawberries that have been fresh frozen in syrup transform our creamy vanilla soft serve and traditional shortcake into this ever popular all season big treat."
         },
         {
           "type": "featured-item",
-          "title": "Pineapple Flip Sundae",
+          "name": "Pineapple Flip Sundae",
           "price": "$5.99",
           "description": "Vanilla ice-cream between two pieces of pound cake, with our homemade brown sugar syrup, crushed pineapple, maraschino cheries, and whipped cream."
         },
         {
           "type": "featured-item",
-          "title": "Ice-cream Nachos",
+          "name": "Ice-cream Nachos",
           "price": "$5.99",
           "description": "Waffle cone chips served with vanilla ice-cream, hot fudge, caramel, whipped cream, cinnamon & a cherry. (Gallipolis only)"
         },
