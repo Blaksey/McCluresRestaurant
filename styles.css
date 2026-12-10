@@ -195,12 +195,18 @@ main h2 {
     margin-top: 30px;
 }
 
-.feature-card {
+.feature-card,
+.location-card,
+.timeline-item {
     background: var(--white);
     padding: 30px;
+    border: 1px solid var(--line);
     border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px rgba(23, 35, 69, 0.07);
+}
+
+.feature-card {
     text-align: center;
-    box-shadow: var(--shadow-md);
     transition: transform var(--transition-fast);
 }
 
@@ -251,6 +257,26 @@ main h2 {
     color: var(--text-dark);
 }
 
+.callout {
+    margin-top: 40px;
+    padding: 30px;
+    background: var(--paper-deep);
+    border: 1px solid var(--line);
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+
+.callout-details {
+    padding: 20px;
+    background: var(--white);
+    text-align: start;
+}
+
+.callout h2 {
+    margin: 0 0 1rem;
+    color: var(--primary);
+}
+
 /* About Section */
 .about-section {
     padding: 60px 20px;
@@ -275,10 +301,6 @@ main h2 {
 
 /* Locations */
 .location-card {
-    background: var(--white);
-    padding: 30px;
-    border-radius: var(--border-radius);
-    box-shadow: var(--shadow-md);
     margin-bottom: 30px;
 }
 
@@ -408,10 +430,6 @@ main h2 {
 }
 
 .timeline-item {
-    background: var(--white);
-    padding: 30px;
-    border-radius: var(--border-radius);
-    box-shadow: var(--shadow-sm);
     margin-bottom: 30px;
     margin-left: 40px;
     position: relative;
