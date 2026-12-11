@@ -12,14 +12,12 @@ async function loadComponent(elementId, filePath) {
 // Set active navigation link based on current page
 function setActiveNavLink() {
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('.nav-menu a');
+    const navLinks = document.querySelectorAll('.navbar a');
 
     navLinks.forEach(link => {
         const linkPage = link.getAttribute('href');
         if (linkPage === currentPage) {
-            link.classList.add('active');
-        } else {
-            link.classList.remove('active');
+            link.setAttribute('aria-current', 'page');
         }
     });
 }
@@ -32,32 +30,23 @@ document.addEventListener('DOMContentLoaded', async function() {
     // Set active nav link
     setActiveNavLink();
 
-    // Mobile menu toggle
     const menuToggle = document.getElementById('menuToggle');
     const navMenu = document.getElementById('navMenu');
 
-    if (menuToggle) {
-        menuToggle.addEventListener('click', function() {
-            navMenu.classList.toggle('active');
+    if (menuToggle && navMenu) {
+        const setExpanded = (expanded) => menuToggle.setAttribute('aria-expanded', String(expanded));
+        menuToggle.addEventListener('click', () => setExpanded(menuToggle.getAttribute('aria-expanded') === 'false'));
+        document.addEventListener('click', (event) => {
+            if (!navMenu.contains(event.target) && !menuToggle.contains(event.target)) setExpanded(false);
         });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+                setExpanded(false);
+                menuToggle.focus();
+            }
+        });
+        window.matchMedia('(max-width: 768px)').addEventListener('change', () => setExpanded(false));
     }
-
-    // Close menu when clicking outside
-    document.addEventListener('click', function(event) {
-        const isClickInsideNav = navMenu.contains(event.target);
-        const isClickOnToggle = menuToggle.contains(event.target);
-
-        if (!isClickInsideNav && !isClickOnToggle && navMenu.classList.contains('active')) {
-            navMenu.classList.remove('active');
-        }
-    });
-
-    // Close menu when window is resized to desktop size
-    window.addEventListener('resize', function() {
-        if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
-            navMenu.classList.remove('active');
-        }
-    });
 
     // Back to Top Button
     const backToTopButton = document.getElementById('backToTop');

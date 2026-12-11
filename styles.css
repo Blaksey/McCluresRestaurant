@@ -112,26 +112,13 @@ main h2 {
 }
 
 .nav-menu a:hover,
-.nav-menu a.active {
+.nav-menu a[aria-current="page"] {
     opacity: 0.8;
     text-decoration: underline;
 }
 
-.menu-toggle {
+.mobile-nav-actions {
     display: none;
-    background: none;
-    border: none;
-    cursor: pointer;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    background-color: white;
-    transition: all 0.3s;
 }
 
 /* Hero Section */
@@ -307,6 +294,25 @@ main h2 {
 .location-card h3 {
     color: var(--primary);
     margin-bottom: 1rem;
+}
+
+.location-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.location-actions a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 14px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    color: var(--primary);
+    font-weight: 650;
+    text-underline-offset: .2em;
 }
 
 .location-card .hours {
@@ -559,31 +565,63 @@ footer p {
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
-    .menu-toggle {
+    .mobile-nav-actions {
         display: flex;
+        gap: 2px;
+    }
+
+    .mobile-nav-actions a, .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        min-width: 44px;
+        padding-inline: 8px;
+        color: var(--white);
+        font: inherit;
+        font-weight: 650;
+        text-decoration: none;
+    }
+
+    .mobile-nav-actions a[aria-current="page"] {
+        text-decoration: underline;
+        text-underline-offset: .2em;
+    }
+
+    .menu-toggle {
+        background: transparent;
+        border: 1px solid currentColor;
+        border-radius: 5px;
+        cursor: pointer;
     }
 
     .nav-menu {
+        display: none;
         position: absolute;
         top: 100%;
         left: 0;
         right: 0;
         background-color: var(--primary);
         flex-direction: column;
-        padding: 0;
+        padding: .5rem 0;
         gap: 0;
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height var(--transition-fast) ease-out, padding var(--transition-fast) ease-out;
+        max-height: calc(100dvh - 76px);
+        overflow: auto;
     }
 
-    .nav-menu.active {
-        max-height: 500px;
-        padding: 1rem 0;
+    .nav-container:has(.menu-toggle[aria-expanded="true"]) .nav-menu {
+        display: flex;
     }
 
-    .nav-menu li {
-        padding: 0.5rem 20px;
+    .nav-menu .desktop-nav-link {
+        display: none;
+    }
+
+    .nav-menu a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding-inline: 20px;
     }
 
     .hero-logo {
