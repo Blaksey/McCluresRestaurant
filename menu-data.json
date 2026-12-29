@@ -517,14 +517,16 @@
         {
           "type": "featured-item",
           "name": "Pineapple Flip Sundae",
+          "badge": "Gallipolis Only",
           "price": "$5.99",
           "description": "Vanilla ice-cream between two pieces of pound cake, with our homemade brown sugar syrup, crushed pineapple, maraschino cheries, and whipped cream."
         },
         {
           "type": "featured-item",
           "name": "Ice-cream Nachos",
+          "badge": "Gallipolis Only",
           "price": "$5.99",
-          "description": "Waffle cone chips served with vanilla ice-cream, hot fudge, caramel, whipped cream, cinnamon & a cherry. (Gallipolis only)"
+          "description": "Waffle cone chips served with vanilla ice-cream, hot fudge, caramel, whipped cream, cinnamon & a cherry."
         },
         {
           "type": "subheading",
@@ -615,7 +617,6 @@
             "Peanut Butter",
             "Peanut Butter Marshmallow",
             "Pineapple",
-            "Pumpkin",
             "Raspberry",
             "Root Beer",
             "Strawberry",
@@ -688,8 +689,7 @@
             "Reese Cup",
             "Strawberry Cheesecake",
             "Cheesecake",
-            "Cookie Dough",
-            "Pumpkin Cheesecake"
+            "Cookie Dough"
           ],
           "label": "Flavors"
         },
@@ -772,7 +772,7 @@
         },
         {
           "type": "subheading",
-          "text": "Thrive Farmer's Cold Brew"
+          "text": "REVV Cold Brew"
         },
         {
           "type": "badge",
@@ -794,16 +794,16 @@
         {
           "type": "chip-group",
           "items": [
-            "Vanilla",
-            "Caramel",
             "Banana Brûlée",
-            "Samoa",
             "Blondie",
             "Brown Sugar Cinnamon",
-            "Pumpkin",
+            "Caramel",
+            "Chocolate Covered Cherry",
+            "Honey",
             "Mocha",
             "Peppermint Mocha",
-            "Honey"
+            "Samoa",
+            "Vanilla"
           ],
           "label": "Flavors"
         },
